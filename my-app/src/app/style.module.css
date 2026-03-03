@@ -1,0 +1,54 @@
+
+body {
+  --bs-body-color: white;
+  background: url("https://courses.ics.hawaii.edu/ics314s26/morea/ui-frameworks/murphyshawaiilogo.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+#topMenu {
+  background-attachment:#1b4F24;
+  color: white;
+  padding-bottom: 15px;
+}
+
+#centerText {
+  color: white;
+  height: 500px;
+}
+#bottomMenu {
+  background-attachment:#1b4F24;
+  color: white;
+  padding-bottom: 15px;
+}
+
+.nav-link {
+  color: white;
+}
+
+.navbar-toggler {
+  border-color: white;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.nav-link-icon {
+  color: invert(1);
+}
+
+.nav-link:hover {
+  color: blue;
+}
+
+div.nav-item.nav-link {
+  color: white;
+}
+
+#topMenu, #bottomMenu {
+  background-color: #1B4F24;
+}
+
+#centerText {
+  height: 650px;
+}

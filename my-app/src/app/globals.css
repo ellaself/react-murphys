@@ -13,6 +13,10 @@ body {
   padding-bottom: 15px;
 }
 
+#topMenu .nav-link:hover {
+  color: blue !important;
+}
+
 #centerText {
   color: white;
   height: 650px;
@@ -47,6 +51,7 @@ body {
 .nav-link:hover {
   color: blue;
 }
+
 
 div.nav-item.nav-link {
   color: white;

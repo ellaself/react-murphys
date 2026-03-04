@@ -28,15 +28,15 @@ const TopMenu = () => (
           />
         </Navbar.Brand>
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
-      <Navbar.Collapse id="basic-navbar-nav" >
-        <Nav className="ms-auto flex-row flex-lg-row justify-conten-center text-center ">
-          <Nav.Link className="p-2 text-white nav-link">Home</Nav.Link>
-          <Nav.Link className="p-2 text-white">About Us</Nav.Link>
-          <Nav.Link className="p-2 text-white">St. Patricks Day</Nav.Link>
-          <Nav.Link className="p-2 text-white">To Go Ordering</Nav.Link>
-          <Nav.Link className="p-2 text-white"><Instagram /></Nav.Link>
-          <Nav.Link className="p-2 text-white"><Facebook /></Nav.Link>
-          <Nav.Link className="p-2 text-white"><Twitter /></Nav.Link>
+      <Navbar.Collapse id="basic-navbar-nav">
+        <Nav className="ms-auto flex-row flex-lg-row justify-conten-center text-left">
+          <Nav.Link className="p-3 text-white nav-link">Home</Nav.Link>
+          <Nav.Link className="p-3 text-white">About Us</Nav.Link>
+          <Nav.Link className="p-3 text-white">St. Patricks Day</Nav.Link>
+          <Nav.Link className="p-3 text-white">To Go Ordering</Nav.Link>
+          <Nav.Link className="py-3 px-2 text-white"><Instagram /></Nav.Link>
+          <Nav.Link className="py-3 px-2 text-white"><Facebook /></Nav.Link>
+          <Nav.Link className="py-3 px-2 text-white"><Twitter /></Nav.Link>
         </Nav>
       </Navbar.Collapse>
     </Container>
@@ -45,9 +45,9 @@ const TopMenu = () => (
 
 const Middle = () => (
   <Row className="d-flex align-items-center justify-content-center text-center" id="centerText">
-    <h3>Now Accepting Reservations For St. Patrick&apos;s Day<br />
+    <h1 className ="px-5"><b>Now Accepting Reservations For St. Patrick&apos;s Day<br />
     Please call 808-531-0422 for reservations<br />
-    St. Patrick&apos;s Day To-Go Orders can be ordered on our website menu</h3>
+    St. Patrick&apos;s Day To-Go Orders can be ordered on our website menu</b></h1>
   </Row>
 );
 

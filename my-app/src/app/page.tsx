@@ -1,6 +1,4 @@
 "use client";
-import styles from "./style.module.css";
-import 'bootstraps/dist/css/boostrap.min.css'
 
 import {
   Container,
@@ -8,6 +6,7 @@ import {
   Nav,
   Row,
   Col,
+  Image
 } from "react-bootstrap";
 
 import {
@@ -17,21 +16,27 @@ import {
 } from "react-bootstrap-icons";
 
 
-
-
 const TopMenu = () => (
-  <Navbar bg="light" expand="lg">
-    <Container>
+  <Navbar expand="lg" variant="light" id="topMenu">
+    <Container className="bottomMenu text-white" >
+       <Navbar.Brand href="#">
+          <Image
+            src="https://courses.ics.hawaii.edu/ics314s26/morea/ui-frameworks/murphyshawaiilogo.png"
+            alt="murhpysLogo"
+            width={250}
+            height={120}
+          />
+        </Navbar.Brand>
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
-      <Navbar.Collapse id="basic-navbar-nav end">
-        <Nav className="me-auto align-items-center">
-          <Nav.Link className="p-1">Home</Nav.Link>
-          <Nav.Link className="p-1">About Us</Nav.Link>
-          <Nav.Link className="p-1">St. Patricks Day</Nav.Link>
-          <Nav.Link className="p-1">To Go Ordering</Nav.Link>
-          <Nav.Link className="p-1"><Instagram /></Nav.Link>
-          <Nav.Link className="p-1"><Facebook /></Nav.Link>
-          <Nav.Link className="p-1"><Twitter /></Nav.Link>
+      <Navbar.Collapse id="basic-navbar-nav" >
+        <Nav className="ms-auto flex-row flex-lg-row justify-conten-center text-center ">
+          <Nav.Link className="p-2 text-white nav-link">Home</Nav.Link>
+          <Nav.Link className="p-2 text-white">About Us</Nav.Link>
+          <Nav.Link className="p-2 text-white">St. Patricks Day</Nav.Link>
+          <Nav.Link className="p-2 text-white">To Go Ordering</Nav.Link>
+          <Nav.Link className="p-2 text-white"><Instagram /></Nav.Link>
+          <Nav.Link className="p-2 text-white"><Facebook /></Nav.Link>
+          <Nav.Link className="p-2 text-white"><Twitter /></Nav.Link>
         </Nav>
       </Navbar.Collapse>
     </Container>
@@ -40,15 +45,16 @@ const TopMenu = () => (
 
 const Middle = () => (
   <Row className="d-flex align-items-center justify-content-center text-center" id="centerText">
-    <h1>Now Accepting Reservations For St. Patrick&apos;s Day</h1>
-    <h1>Please call 808-531-0422 for reservations</h1>
-    <h1>St. Patrick&apos;s Day To-Go Orders can be ordered on our website menu</h1>
+    <h3>Now Accepting Reservations For St. Patrick&apos;s Day<br />
+    Please call 808-531-0422 for reservations<br />
+    St. Patrick&apos;s Day To-Go Orders can be ordered on our website menu</h3>
   </Row>
 );
 
 const Footer = () => (
-  <Container className={styles.footer} id="bottomMenu">
-    <Row>
+  <Container id="bottomMenu" fluid>
+  <Container className = "px-7 pt-3 mx-10" id="bottomMenu">
+    <Row className="justify-content-between ">
       <Col>
         Lunch <hr />
         Monday - Friday: 11:00am - 2:30pm<br />
@@ -67,6 +73,7 @@ const Footer = () => (
         Saturday-Sunday: Not open
       </Col>
     </Row>
+  </Container>
   </Container>
 );
 

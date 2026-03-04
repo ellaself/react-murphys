@@ -45,10 +45,15 @@ div.nav-item.nav-link {
   color: white;
 }
 
-#topMenu, #bottomMenu {
+.TopMenu{
   background-color: #1B4F24;
 }
 
 #centerText {
   height: 650px;
+}
+
+.Footer{
+  background-color: #1B4F24;
+  color: white;
 }
